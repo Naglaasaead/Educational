@@ -1,10 +1,11 @@
 import React from 'react'
+import Home from './Home'
 
 function Main() {
   return (
-    <div>
-      Main
-    </div>
+    <main>
+      <Home></Home>
+    </main>
   )
 }
 
